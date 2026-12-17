@@ -215,7 +215,7 @@
         x="154.01"
         y="12.5"
         data-testid="issues_authored"
-      >4</text></a>
+      >5</text></a>
     </g>
   </g></g><g transform="translate(0, 44)"><g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)"><a href="https://github.com/search?q=repo%3ALin-arm%2FGKD_subscription%20commenter%3ALin-arm+-author%3ALin-arm&amp;type=issues">
@@ -230,7 +230,7 @@
         x="154.01"
         y="12.5"
         data-testid="issues_commented"
-      >162</text></a>
+      >163</text></a>
     </g>
   </g></g>
     </g></svg>
