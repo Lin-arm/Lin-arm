@@ -170,7 +170,7 @@
         x="154.01"
         y="12.5"
         data-testid="prs_authored"
-      >1</text></a>
+      >2</text></a>
     </g>
   </g><g transform="translate(210, 0)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)"><a href="https://github.com/search?q=repo%3ALin-arm%2FGKD_subscription%20commenter%3ALin-arm+-author%3ALin-arm&amp;type=pullrequests">
@@ -230,7 +230,7 @@
         x="154.01"
         y="12.5"
         data-testid="issues_commented"
-      >169</text></a>
+      >170</text></a>
     </g>
   </g></g>
     </g></svg>
